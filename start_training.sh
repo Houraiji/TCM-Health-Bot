@@ -1,0 +1,1 @@
+nohup python3 train_lora.py > ./train_lora.log 2>&1 &
