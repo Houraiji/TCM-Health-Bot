@@ -2,8 +2,6 @@
 venv/
 ENV/
 
-/models/
-/output/
 
 __pycache__/
 *.pyc

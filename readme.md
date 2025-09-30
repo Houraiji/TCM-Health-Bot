@@ -1,10 +1,5 @@
 # 智能中医药健康咨询助手 (Intelligent TCM Health Consultation Bot)
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
-![Framework](https://img.shields.io/badge/Framework-FastAPI_&_Gradio-green.svg)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.1+-orange.svg)
-![Transformers](https://img.shields.io/badge/Hugging_Face-Transformers-yellow.svg)
-![Docker](https://img.shields.io/badge/Docker-Ready-blue.svg)
 
 ## 1. 项目概述
 
